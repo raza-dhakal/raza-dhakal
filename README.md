@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Raza Dhakal</h1>
-<h3 align="center">💻 IT Student in Japan | Future Full Stack Developer</h3>
+<h3 align="center">💻 IT Student in Japan | Full Stack Developer</h3>
 
 ---
 
@@ -42,7 +42,8 @@
 ## 🚀 Featured Project
 - ☕ **RD Cafe Website**  
   → Flask + MySQL based coffee shop system  
-
+## 🌐 Live Project
+🚀 [View RD Cafe Live](https://rd-cafe-website.onrender.com))
 ---
 
 ## 🌐 Connect With Me
