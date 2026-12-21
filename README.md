@@ -43,7 +43,8 @@
 - ☕ **RD Cafe Website**  
   → Flask + MySQL based coffee shop system  
 ## 🌐 Live Project
-🚀 [View RD Cafe Live]((https://rd-cafe-bar.vercel.app))
+🚀 [View RD Cafe Live]
+https://rd-cafe-bar.vercel.app
 ---
 
 ## 🌐 Connect With Me
